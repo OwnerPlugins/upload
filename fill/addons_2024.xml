@@ -411,6 +411,9 @@
     </plugins>
     <!-- GAMES -->
     <plugins cont="Games Tools ">
+        <plugin name="E2games v.0.5.000 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-e2games_0.5.000_all.ipk"</url>
+        </plugin>
         <plugin name="Schiffe v.7.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_game/enigma2-plugin-extensions-schiffe_7.1.1_all.ipk"</url>
         </plugin>
