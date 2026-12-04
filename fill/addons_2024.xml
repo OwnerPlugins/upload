@@ -3353,6 +3353,9 @@
         <plugin name="FHD Areadeltasat Dragon Poster Backdrop v.4.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2_plugin_skins_areadeltasat_fhd_dragon_4_2_Poster_Backdrop.ipk"</url>
         </plugin>
+        <plugin name="FHD Aglare v.9.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk"</url>
+        </plugin>
         <plugin name="FHD satellite-forum-fullhd_1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skin-satellite-forum-fullhd_1.0_all.ipk"</url>
         </plugin>
@@ -3809,17 +3812,17 @@
     </plugins>
     <!-- Skins_Oebased -->
     <plugins cont="Skins Oe Based ">
-        <plugin name="FHD COBALT EGAMI 11.11.2025 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-cobaltfhd_EGAMI-11.11.2025_all.ipk"</url>
-        </plugin>
-        <plugin name="FHD Odreamy v.2.6 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-odreamy-fhd_2.6_all.ipk"</url>
+        <plugin name="FHD Aglare v.9.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk"</url>
         </plugin>
         <plugin name="FHD Aglare v.8.6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-aglare-fhd_8.6_all.ipk"</url>
         </plugin>
         <plugin name="FHD Artemis mod.dragon poster-backdrop v.8.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-artemis-mod-dragon_8.5.poster.backdrop_all.ipk"</url>
+        </plugin>
+        <plugin name="FHD COBALT EGAMI 11.11.2025 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-cobaltfhd_EGAMI-11.11.2025_all.ipk"</url>
         </plugin>
         <plugin name="FHD Dark v.1.7 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-darkfhd_v1.7_all.ipk"</url>
@@ -3864,11 +3867,14 @@
         <plugin name="FHD Maxy v.1.4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-maxy-fhd_1.4_all.ipk"</url>
         </plugin>
-        <plugin name="FHD Maxy Pro v.1.1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-maxypro_1.1_all.ipk"</url>
+        <plugin name="FHD Maxy Pro v.1.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-maxypro_1.4_all.ipk"</url>
         </plugin>
         <plugin name="FHD Metrix Neo 7S v.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-metrixfhd-neo_V.7s_v2_all.ipk"</url>
+        </plugin>
+        <plugin name="FHD Odreamy v.2.6 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-odreamy-fhd_2.6_all.ipk"</url>
         </plugin>
         <plugin name="FHD Xmas Meets Skallihd mod.Fhd v.1.03 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-xmas-meets-skallihd-mod-fhd_1.03_all.ipk"</url>
