@@ -651,6 +651,9 @@
         <plugin name="Stream Hunter v.8 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/stream_hunter8_all.ipk"</url>
         </plugin>
+        <plugin name="Stream Player all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/stream-player_latest_all.ipk"</url>
+        </plugin>
         <plugin name="Stream Title Songs v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-streamtitle_1.0_all.ipk"</url>
         </plugin>
@@ -2416,9 +2419,6 @@
     </plugins>
     <!-- SPORT -->
     <plugins cont="Sport Tools ">
-        <plugin name="Search Channels v.1.0.1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-searchan-dev_1.0.1_all.ipk"</url>
-        </plugin>
         <plugin name="Eurojackpot 201011 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-eurojackpot_201011_all.ipk"</url>
         </plugin>
@@ -2451,6 +2451,12 @@
         </plugin>
         <plugin name="Kicker 3.6 rc5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-kicker_3.6rc5_all.ipk"</url>
+        </plugin>
+        <plugin name="Search Channels v.1.0.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-searchan-dev_1.0.1_all.ipk"</url>
+        </plugin>
+        <plugin name="Simply Score v.1.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-simplyscores_1.0_all.ipk"</url>
         </plugin>
         <plugin name="Sofascore 1.0+git5+fe8ae61-r0 cortexa15hf-neon-vfpv4">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-sofascore_1.0+git5+fe8ae61-r0_cortexa15hf-neon-vfpv4.ipk"</url>
@@ -3353,8 +3359,8 @@
         <plugin name="FHD Areadeltasat Dragon Poster Backdrop v.4.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2_plugin_skins_areadeltasat_fhd_dragon_4_2_Poster_Backdrop.ipk"</url>
         </plugin>
-        <plugin name="FHD Aglare v.9.0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0_all.ipk"</url>
+        <plugin name="FHD Aglare v.9.0.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0.1_all.ipk"</url>
         </plugin>
         <plugin name="FHD satellite-forum-fullhd_1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skin-satellite-forum-fullhd_1.0_all.ipk"</url>
