@@ -3918,6 +3918,15 @@
         <plugin name="FHD Froid v.3.30 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-froid_3.30_all.ipk"</url>
         </plugin>
+
+        <plugin name="FHD FullNight last all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-fhd.ipk"</url>
+        </plugin>
+        <plugin name="WQHD FullNight last all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-wqhd.ipk"</url>
+        </plugin>
+
+
         <plugin name="FHD Infinity neo v.7s-v6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-infinity-neo_V.7s-v6_all.ipk"</url>
         </plugin>
