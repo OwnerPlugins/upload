@@ -1679,6 +1679,9 @@
         <plugin name="Mmboot Dreambox v.1.40 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/mmboot-dreambox_1.40_all.ipk"</url>
         </plugin>
+        <plugin name="Multiboot Selector v.1.14-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-multibootselector_1.14-r0_all.ipk"</url>
+        </plugin>
         <plugin name="Multiboot Flashonline v.7.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-multiboot-flashonline_7.1_all.ipk"</url>
         </plugin>
@@ -1687,12 +1690,6 @@
         </plugin>
         <plugin name="Neoboot v.9.69 vip all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot_9.69_all.ipk"</url>
-        </plugin>
-        <plugin name="Neoboot v.9.65 vip all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot-v9.65-VIP_all.ipk"</url>
-        </plugin>
-        <plugin name="Neoboot v.8.05 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot_8.05_all.ipk"</url>
         </plugin>
         <plugin name="Neoboot duo4k v.5.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_multiboot/enigma2-plugin-extensions-neoboot-duo4k_5.3_all.ipk"</url>
