@@ -131,7 +131,7 @@
         </plugin>
         <plugin name="LCN Settings Builder v.2.4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-extensions-lcnsettingbuilder_2.4_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="LCN Scanner 2.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-systemplugins-lcnscanner_2.0_all.ipk"</url>
         </plugin>
@@ -293,7 +293,7 @@
         </plugin>
         <plugin name="Epg Translator NG all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-epgtranslatorng_1.0-r5.2_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="Epg Translator v.git3300+4a35314-r0_PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-epgtranslator_git3300+4a35314-r0_PY3.ipk"</url>
         </plugin>
@@ -494,7 +494,7 @@
         </plugin>
         <plugin name="Iptv Archive v.2.0.94 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-iptvarchive_2.0.94_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="Iptv Bouquet v.1.0 r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-iptvbouquet_1.0_r0_all.ipk"</url>
         </plugin>
@@ -707,7 +707,7 @@
         </plugin>
         <plugin name="ZouPlayer v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-ZouPlayer_1.1_all.ipk"</url>
-        </plugin>        
+        </plugin>
     </plugins>
     <!-- KIDDAC -->
     <plugins cont="KiddaC OE2.0 ">
@@ -897,7 +897,7 @@
         </plugin>
         <plugin name="RSILive v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.0_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="RSS Reader v.1.15 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rssreader_1.15_all.ipk"</url>
         </plugin>
@@ -912,7 +912,7 @@
         </plugin>
         <plugin name="SLWebcam 1.0.3 Mod Lululla">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-slwebcams_1.0.3_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="Spinner Selector +300 v.3.3 Mod Lululla">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-spinner-selector_3.3_all.ipk"</url>
         </plugin>
@@ -1103,10 +1103,10 @@
     <plugins cont="Plugins OE2.2/2.5/2.6 ">
         <plugin name="libopenssl1_1.1.1w-r0.2_arm64">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/libopenssl1_1.1.1w-r0.2_arm64.deb"</url>
-        </plugin>    
+        </plugin>
         <plugin name="libopenssl3_3.3.2-r0.2_arm64">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/libopenssl3_3.3.2-r0.2_arm64.deb"</url>
-        </plugin>        
+        </plugin>
         <plugin name="lib32 dreamwidevine 1.0 r0.2 armhf">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/lib32-dreamwidevine_1.0-r0.2_armhf.deb"</url>
         </plugin>
@@ -1182,11 +1182,11 @@
         <plugin name="cfg Zoom Final FIX7x all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-cfg_Zoom_Final_FIX7x_all.deb"</url>
         </plugin>
-        
+
         <plugin name="Channel Lingo v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-ChannelLingo_1.1_all.deb"</url>
-        </plugin>        
-        
+        </plugin>
+
         <plugin name="Channel Selection Plus v.0.1.1-r4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-channelselectionplus_0.1.1-r8_all.deb"</url>
         </plugin>
@@ -1234,7 +1234,7 @@
         </plugin>
         <plugin name="E2 Security v.1.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/E2-Security_1.1.1_all.deb"</url>
-        </plugin>        
+        </plugin>
         <plugin name="E2iplayer v.h1+git3988+7977fec-r4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-e2iplayer_h1+git3988+7977fec-r4_all.deb"</url>
         </plugin>
@@ -1440,7 +1440,7 @@
         </plugin>
         <plugin name="OpenCam View v2.0.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-opencamview_2.0.3_all.deb"</url>
-        </plugin>        
+        </plugin>
         <plugin name="Openvpn v.2.5.9-r0.0 mipsel">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/openvpn_2.5.9-r0.0__mipsel.deb"</url>
         </plugin>
@@ -1554,7 +1554,7 @@
         </plugin>
         <plugin name="The Weather v.5.23 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_5.23_all.deb"</url>
-        </plugin>        
+        </plugin>
         <plugin name="The Weather v.3.2 mod. Caught all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_3.2_all.deb"</url>
         </plugin>
@@ -2671,7 +2671,7 @@
 
         <plugin name="Cutsclear iet-1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-cutsclear_1.2_all.ipk"</url>
-        </plugin> 
+        </plugin>
         <plugin name="Device Manager 1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-systemplugins-devicemanager_1.2_all.ipk"</url>
         </plugin>
@@ -2695,7 +2695,7 @@
         </plugin>
         <plugin name="E2 Tvplayer v.1.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-e2tvplayer_1.1.0_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="Eparted_0.13-r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/eparted_0.13-r1_all.ipk"</url>
         </plugin>
@@ -3041,11 +3041,11 @@
         <plugin name="OaWeather-iet v.1.4B all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-oaweatheriet5_1.4B_all.ipk"</url>
         </plugin>
-        <plugin name="The Weather v.5.23 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_5.23_all.ipk"</url>
-        </plugin>        
+        <plugin name="Speedy The Weather v.1.2.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-speedytheweather_1.2.9_all.ipk"</url>
+        </plugin>
         <plugin name="The Weather v.5.6 mod. Caught all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather_5.6_all.ipk"</url>
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-theweather_5.6_all.ipk"</url>
         </plugin>
         <plugin name="The Weather v.5.8 Mod. by iet5 all ">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-theweatheriet5_5.8_all.ipk"</url>
@@ -3061,7 +3061,7 @@
         </plugin>
         <plugin name="Foreca One v.1.3.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-foreca-one_1.3.5_all.ipk"</url>
-        </plugin>       
+        </plugin>
         <plugin name="Weather Plugin py3 v.7.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherplugin-py3_7.0_all.ipk"</url>
         </plugin>
@@ -3359,8 +3359,8 @@
         <plugin name="FHD Areadeltasat Dragon Poster Backdrop v.4.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2_plugin_skins_areadeltasat_fhd_dragon_4_2_Poster_Backdrop.ipk"</url>
         </plugin>
-        <plugin name="FHD Aglare v.9.0.1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.0.1_all.ipk"</url>
+        <plugin name="FHD Aglare v.9.1.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skins-aglare_9.1.0_all.ipk"</url>
         </plugin>
         <plugin name="FHD satellite-forum-fullhd_1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skin_All/enigma2-plugin-skin-satellite-forum-fullhd_1.0_all.ipk"</url>
@@ -3796,10 +3796,10 @@
         </plugin>
         <plugin name="FHD Cineview mla v.1.1.7.2.8 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OBH/enigma2-plugin-skins-cineview-fhd-mla_1.1.7.2.8+openbhvix_all.ipk"</url>
-        </plugin>   
+        </plugin>
         <plugin name="FHD Cobalt V3-16.11.2025 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OBH/enigma2-plugin-skins-cobaltfhd_OBH-V3-16.11.2025_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="FHD Cobalt v.21.01.2024 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OBH/enigma2-plugin-skins_CobaltFHD.OBH.21.01.2024_all.ipk"</url>
         </plugin>
@@ -3866,7 +3866,7 @@
         </plugin>
         <plugin name="FHD Liis8 v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-skin-liis8-fhd_1.0_all.ipk"</url>
-        </plugin>   
+        </plugin>
         <plugin name="FHD Luka v.1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-luka-fhd_1.2_all.ipk"</url>
         </plugin>
@@ -3905,7 +3905,7 @@
         </plugin>
         <plugin name="FHD Cobalt V3-16.11.2025 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-cobaltfhd_OpenATV-V3-16.11.2025_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="FHD Cobalt 3 py3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-cobaltfhd3_atv-python3_all.ipk"</url>
         </plugin>
@@ -3950,7 +3950,7 @@
         </plugin>
         <plugin name="FHD Liis8 v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-skin-liis8-fhd_1.0_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="FHD Luka v.1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-luka-fhd_1.2_all.ipk"</url>
         </plugin>
@@ -4056,7 +4056,7 @@
         </plugin>
         <plugin name="FHD Cobalt OpenPLI V3-16.11.2025 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenPli/enigma2-plugin-skins-cobaltfhd_OpenPLI-V3-16.11.2025_all.ipk"</url>
-        </plugin>        
+        </plugin>
         <plugin name="FHD Cobalt OpenPli 05.06.2024 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenPli/enigma2-plugin-skins-cobaltfhd_OpenPli.05.06.2024_all.ipk"</url>
         </plugin>
