@@ -1739,8 +1739,8 @@
         <plugin name="Autocamsetup v.0.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-systemplugins-autocamsetup_0.6_all.ipk"</url>
         </plugin>
-        <plugin name="Boxpirates Cammanager v.2.3 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_2.3_all.ipk"</url>
+        <plugin name="Boxpirates Cammanager v.2.3.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-boxpirates-cammanager_2.3.1_all.ipk"</url>
         </plugin>
         <plugin name="Camcenter v.3.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_ppanel/enigma2-plugin-extensions-camcenter_3.0_all.ipk"</url>
@@ -2720,8 +2720,8 @@
         <plugin name="Fritzcall_20220508-rev1620 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-fritzcall_20220508-rev1620_all.ipk"</url>
         </plugin>
-        <plugin name="Fritzdect v.2.0.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-fritzdect_v2.0.8_all.ipk"</url>
+        <plugin name="Fritzdect v.2.1.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-fritzdect_v2.1.1_all.ipk"</url>
         </plugin>
         <plugin name="Glass Utility 12.12">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-glasssysutil_12.12_all.ipk"</url>
