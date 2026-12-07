@@ -1576,6 +1576,9 @@
         <plugin name="Tivimatee2 v.1.0.37 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tivimatee2_1.0.37_all.deb"</url>
         </plugin>
+        <plugin name="Tivi Sport v.1.5 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.5_all.deb"</url>
+        </plugin>
         <plugin name="TMBD v.8.6-r5-by-Dima73-Mod-RAED">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TMBD_8.6-r5-by-Dima73-Mod-RAED_DreamOS.deb"</url>
         </plugin>
@@ -2473,6 +2476,10 @@
         <plugin name="Telekomsport 2.0+git93+b0dca2f-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-telekomsport_2.0+git93+b0dca2f-r0.ipk"</url>
         </plugin>
+        <plugin name="TiviSport v.1.5-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.5_all.ipk"</url>
+        </plugin>
+        
         <plugin name="Wazzup fnc 1.5 r0 mips32el">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-wazzup-fnc_1.5-r0_mips32el.ipk"</url>
         </plugin>
