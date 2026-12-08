@@ -657,8 +657,11 @@
         <plugin name="Stream Title Songs v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-streamtitle_1.0_all.ipk"</url>
         </plugin>
-        <plugin name="TiviMateE2 v.1.037 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.37_all.ipk"</url>
+        <plugin name="TiviMateE2 v.1.051 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk"</url>
+        </plugin>
+        <plugin name="Tivimatemanager v.1.0.0-beta5 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatemanager_1.0.0-beta5_all.ipk"</url>
         </plugin>
         <plugin name="Torrent Player v.1.3a all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-torreplayer_1.3a_all.ipk"</url>
@@ -2476,8 +2479,8 @@
         <plugin name="Telekomsport 2.0+git93+b0dca2f-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-telekomsport_2.0+git93+b0dca2f-r0.ipk"</url>
         </plugin>
-        <plugin name="TiviSport v.1.5-r0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.5_all.ipk"</url>
+        <plugin name="TiviSport v.1.6-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.6_all.ipk"</url>
         </plugin>
         
         <plugin name="Wazzup fnc 1.5 r0 mips32el">
