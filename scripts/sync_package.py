@@ -101,6 +101,17 @@ def main():
     new_size = pkg_path.stat().st_size
 
     if not matches:
+        if ext == "deb":
+            # Never speculatively publish a .deb for a package that has no
+            # existing .deb anywhere in the repo: without a prior file there
+            # is also no addons_2024.xml entry pointing at one (that's what
+            # "no match" means here), so the build would just sit in the
+            # repo unlinked and unfindable, and get silently rebuilt on
+            # every future version bump. Only build/publish .deb once a
+            # real entry for it exists — add it manually to get started.
+            print(f"SKIP: {package} has no existing .deb to update and no addons_2024.xml "
+                  f"entry would link a new one; not publishing an unlinked .deb.")
+            return
         dest_dir = upload_dir / FALLBACK_DIR[ext]
         dest_dir.mkdir(parents=True, exist_ok=True)
         dest = dest_dir / new_name
