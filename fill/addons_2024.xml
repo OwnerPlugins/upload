@@ -2221,8 +2221,8 @@
         <plugin name="Oscam 11986-emu-r802 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam_11986-emu-r802_all.ipk"</url>
         </plugin>
-        <plugin name="Oscam Icam emu pcsc levi45 12034-803 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12034-803_all.ipk"</url>
+        <plugin name="Oscam Icam emu pcsc levi45 12073-803 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.ipk"</url>
         </plugin>
         <plugin name="Oscam IcamEmu v.10.0.Update-no-Kitte888 all ipk">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_emulator/allbox/enigma2-plugin-softcams-oscamicamall_V.10.0.Update-no-Kitte888_all.ipk"</url>
@@ -2290,8 +2290,8 @@
         <plugin name="CCcam 2.3.2 emu r4 arm-mips DEB">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-softcams-cccam-all-images_239-r4-RAED_OE2.5_all.deb"</url>
         </plugin>
-        <plugin name="Oscam Icam emu pcsc levi45 12034-803 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12034-803_all.deb"</url>
+        <plugin name="Oscam Icam emu pcsc levi45 12073-803 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-emu-pcsc-levi45_12073-803_all.deb"</url>
         </plugin>
         <plugin name="Oscam 11719 Osdreambox all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/Emulators/Allbox/enigma2-plugin-softcams-oscam-osdreambox_11.719.deb"</url>
