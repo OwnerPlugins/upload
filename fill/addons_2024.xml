@@ -814,6 +814,9 @@
         <plugin name="Apsat TV v.1.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apsattv_1.5_all.ipk"</url>
         </plugin>
+        <plugin name="AstroSky v.1.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.0_all.ipk"</url>
+        </plugin>
         <plugin name="Bouquet Updaterv.3.2.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-bouquetupdater_3.2.3_dev_all.ipk"</url>
         </plugin>
