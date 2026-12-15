@@ -14,8 +14,8 @@
         <plugin name="Backupandflash_1.0-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_backup/enigma2-plugin-extensions-backupandflash_1.0-r0_all.ipk"</url>
         </plugin>
-        <plugin name="Backupsuite 3.0-r12 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_backup/enigma2-plugin-extensions-backupsuite_3.0-r12_all.ipk"</url>
+        <plugin name="Backupsuite 3.0-r13 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_backup/enigma2-plugin-extensions-backupsuite_3.0-r13_all.ipk"</url>
         </plugin>
         <plugin name="Bh backup 0.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_backup/enigma2-plugin-systemplugins-bhbackup_0.1_all.ipk"</url>
@@ -996,7 +996,7 @@
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-backsncovers_1.5_all.deb"</url>
         </plugin>
         <plugin name="Backup Suite v.3.0">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-backupsuite_3.0-r12_all.deb"</url>
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-backupsuite_3.0-r13_all.deb"</url>
         </plugin>
         <plugin name="Bouquet Updater v.3.1.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-bouquetupdater_3.1.0_all.deb"</url>
