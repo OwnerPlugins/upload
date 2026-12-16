@@ -717,8 +717,8 @@
     </plugins>
     <!-- KIDDAC -->
     <plugins cont="KiddaC OE2.0 ">
-        <plugin name="Bouquet Maker Xtream v.1.85.20261214 all all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.85.20261214_all.ipk"</url>
+        <plugin name="Bouquet Maker Xtream v.1.86.20261216_ all all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.86.20261216_all.ipk"</url>
         </plugin>
         <plugin name="eStalker v.1.44.20260807 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-estalker_1.44.20260807_all.ipk"</url>
@@ -763,8 +763,8 @@
     <!-- KIDDAC -->
     <plugins cont="KiddaC OE2.2/2.5/2.6 ">
         <!-- debian -->
-        <plugin name="Bouquet Maker Xtream v.1.85.20261214 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.85.20261214_all.deb"</url>
+        <plugin name="Bouquet Maker Xtream v.1.86.20261216 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.86.20261216_all.deb"</url>
         </plugin>
         <plugin name="eStalker v.1.44_20260807 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-estalker_1.44_20260807.deb"</url>
