@@ -117,6 +117,9 @@
         <plugin name="Autobouquets Maker v.3.3+git913+abf72e8-r0_mips32el all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-systemplugins-autobouquetsmaker_3.3+git913+abf72e8-r0_mips32el.ipk"</url>
         </plugin>
+        <plugin name="Cineviewsettings v.1.0.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-extensions-cineviewsettings_1.0.0_all"</url>
+        </plugin>
         <plugin name="Feeds finder 20191220 V1.0 momi133 OE 2.0 All mips ">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/feeds-finder_20191220-V1.0-momi133-OE2_all.ipk"</url>
         </plugin>
@@ -1283,8 +1286,8 @@
         <plugin name="EPG Language v.3.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-epglanguage_v3.0_all.deb"</url>
         </plugin>
-        <plugin name="EPG translator ng v.6.28 arm64 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-epgtranslatorng_6.28_arm64.deb"</url>
+        <plugin name="EPG translator ng v.6.30 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-epgtranslatorng_6.30_all.deb"</url>
         </plugin>
         <plugin name="Eurojackpot 240202">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-eurojackpot_240202_all.deb"</url>
