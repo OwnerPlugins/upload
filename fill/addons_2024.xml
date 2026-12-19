@@ -911,6 +911,9 @@
         <plugin name="Plugins Panels Show Plugin v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-pluginspanel_1.1_all.ipk"</url>
         </plugin>
+        <plugin name="Radar Aerlain v1.0.5 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radaraerei_1.0.5_all.ipk"</url>
+        </plugin>
         <plugin name="RadioGit v.2.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiogit_2.0_all.ipk"</url>
         </plugin>
@@ -2848,9 +2851,6 @@
         </plugin>
         <plugin name="Quarter Pounder 6.2.0m all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-quarterpounder-6.2.0m.ipk"</url>
-        </plugin>
-        <plugin name="Radar Aerlain v1.0.4 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-radaraerei_1.0.4_all.ipk"</url>
         </plugin>
         <plugin name="Radiologo vti stony272 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-radiologo-vti-stony272_01_all.ipk"</url>
