@@ -324,8 +324,8 @@
         <plugin name="TMDB2 v.2.2.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tmdb2_2.2.1_all.ipk"</url>
         </plugin>
-        <plugin name="TMDB v.1.0.9 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tmdb_1.0.9_all.ipk"</url>
+        <plugin name="TMDB v.1.1.0 mod lululla all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tmdb_1.1.0_all.ipk"</url>
         </plugin>
         <plugin name="TMBD 8.6-r7 by Dima73 Mod.RAED Py3">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-TMBD_8.6-r7-by-Dima73-Mod-RAED_Py3.ipk"</url>
@@ -3888,6 +3888,12 @@
         <plugin name="FHD Xmas Meets Skallihd mod.Fhd v.1.03 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-xmas-meets-skallihd-mod-fhd_1.03_all.ipk"</url>
         </plugin>
+
+        <plugin name="WQHD Lumen v.1.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-lumen_1.1_allipk"</url>
+        </plugin>
+
+
     </plugins>
     <!-- Skins_OpenAtv -->
     <plugins cont="Skins OPEN ATV - EGAMI">
@@ -3928,10 +3934,6 @@
         <plugin name="FHD FullNight last all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-fhd.ipk"</url>
         </plugin>
-        <plugin name="WQHD FullNight last all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-wqhd.ipk"</url>
-        </plugin>
-
 
         <plugin name="FHD Infinity neo v.7s-v6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-infinity-neo_V.7s-v6_all.ipk"</url>
@@ -4015,6 +4017,14 @@
         <plugin name="HD Metrix Confluence Adrenalinnrw v.1.6 by Dragon xtraevent all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-skin-metrixconfluenceatv-adrenalinnrw_1_6full_dragonxtraevent_all.ipk"</url>
         </plugin>
+
+        <plugin name="WQHD FullNight last all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/fullnight-wqhd.ipk"</url>
+        </plugin>
+        <plugin name="WQHD Lumen v.1.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-lumen_1.1_allipk"</url>
+        </plugin>
+
     </plugins>
     <!-- Skins_OpenPli -->
     <plugins cont="Skins OpenPLi ">
