@@ -159,8 +159,8 @@
         <plugin name="Ts Sateditor v. 4.4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-extensions-ts-sateditor_4.4_all.ipk"</url>
         </plugin>
-        <plugin name="Vhannibal Autosetting FHD Mod by Lululla 2.7 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-extensions-ngsetting-fhd_2.7_all.ipk"</url>
+        <plugin name="Vhannibal Autosetting v.3.0 Mod by Lululla all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_settings/enigma2-plugin-extensions-ngsetting_3.0_all.ipk"</url>
         </plugin>
     </plugins>
     <!-- DB-USB -->
