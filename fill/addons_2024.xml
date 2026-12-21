@@ -2684,8 +2684,8 @@
         <plugin name="Device Manager 1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-systemplugins-devicemanager_1.2_all.ipk"</url>
         </plugin>
-        <plugin name="Levi45Dmxcsa 1.0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-levi45dmxcsa_1.0_all.ipk"</url>
+        <plugin name="Levi45Dmxcsa 1.2 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-levi45dmxcsa_1.2_all.ipk"</url>
         </plugin>
         <plugin name="Dmxcsa v1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsa_1.2_all.ipk"</url>
@@ -3305,8 +3305,8 @@
     </plugins>
     <!-- OTHER 2.2 -->
     <plugins cont="Other OE2.2/2.5/2.6 ">
-        <plugin name="Levi45Dmxcsa 1.0_all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-levi45dmxcsa_1.0_all.deb"</url>
+        <plugin name="Levi45Dmxcsa 1.2_all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-levi45dmxcsa_1.2_all.deb"</url>
         </plugin>
         <plugin name="Amazon Prime Dream v.1.4.8 arm64">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-amazonprimedream_1.4.8_arm64.deb"</url>
