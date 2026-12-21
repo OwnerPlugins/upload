@@ -583,6 +583,12 @@
         <plugin name="Merlin Music Player v.7.4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-merlinmusicplayer_7.4.ipk"</url>
         </plugin>
+        <plugin name="Mizouiptvbouquet v.2.1.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-mizouiptvbouquet_2.1.0_all.ipk"</url>
+        </plugin>
+        <plugin name="Mizouiptvfree v.1.5.3 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-mizouiptvfree_1.5.3_all.ipk"</url>
+        </plugin>
         <plugin name="Movie Browser v.4.4 edit Lululla all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-moviebrowser_4.4_all.ipk"</url>
         </plugin>
@@ -1430,8 +1436,11 @@
         <plugin name="Merlinsports v.4.28r1+git0+140d40390c-r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-merlinsports_4.28r1+git0+140d40390c-r1_all.deb"</url>
         </plugin>
-        <plugin name="Memorganizeiet-1.0_all">
+        <plugin name="Memorganizeiet v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-memorganizeiet5_1.0_all.deb"</url>
+        </plugin>
+        <plugin name="Mizouiptvbouquet v.2.1.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-mizouiptvbouquet_2.1.0_all.deb"</url>
         </plugin>
         <plugin name="Mosaic v.2.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-mosaic_2.0_all.deb"</url>
@@ -1603,6 +1612,9 @@
         </plugin>
         <plugin name="Tivimatee2 v.1.0.37 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tivimatee2_1.0.37_all.deb"</url>
+        </plugin>
+        <plugin name="Tivi Epg v.1.0.20 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tiviepg_1.0.20_all.deb"</url>
         </plugin>
         <plugin name="Tivi Sport v.1.0.9 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.9_all.deb"</url>
