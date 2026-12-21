@@ -321,6 +321,9 @@
         <plugin name="Simple Iptv Epg v.4.0.0-r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-simpleiptvepg_4.0.0-r1_all.ipk"</url>
         </plugin>
+        <plugin name="Tivi Epg v.1.0.20 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tiviepg_1.0.20_all.ipk"</url>
+        </plugin>
         <plugin name="TMDB2 v.2.2.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tmdb2_2.2.1_all.ipk"</url>
         </plugin>
