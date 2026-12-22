@@ -23,14 +23,14 @@ jobs:
       cancel-in-progress: false
     steps:
       - name: Checkout source plugin repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ inputs.source_repo }}
           ref: ${{ inputs.source_ref }}
           path: source
 
       - name: Checkout upload repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: OwnerPlugins/upload
           token: ${{ secrets.UPLOAD_REPO_TOKEN }}
