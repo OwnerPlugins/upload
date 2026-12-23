@@ -2834,8 +2834,8 @@
         <plugin name="NoIp auto login v.0.3">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-noipautologin_0.3-r0_all.ipk"</url>
         </plugin>
-        <plugin name="Nextwebif v.0.7.0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-nextwebif_0.7.0_all.ipk"</url>
+        <plugin name="Nextwebif v.0.8.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-nextwebif_0.8.0_all.ipk"</url>
         </plugin>        
         <plugin name="Openwebif 2.2.0-git20240526-r2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-openwebif_2.2.0-git20240526-r2_all.ipk"</url>
