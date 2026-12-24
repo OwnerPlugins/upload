@@ -3044,6 +3044,9 @@
         <plugin name="Surf Shark vpn 1.0.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-surfsharkvpn_1.0.5_all.ipk"</url>
         </plugin>
+        <plugin name="Wireguard Vpn v.3.0-r1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguardvpn_3.0-r1_all.ipk"</url>
+        </plugin>
         <plugin name="Vpn Manager 1.1.7 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-vpnmanager_1.1.7-py3_all.ipk"</url>
         </plugin>
