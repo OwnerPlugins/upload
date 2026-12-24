@@ -3023,6 +3023,9 @@
         <plugin name="OpenVpnManager v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_1.1_all.ipk"</url>
         </plugin>
+        <plugin name="OpenVpn Setup Nord v.0.6 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-openvpnsetupnord_0.6_all.ipk"</url>
+        </plugin>
         <plugin name="Perfect Privacy 1.4.4 PY2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-perfectprivacy_1.4.4_all.ipk"</url>
         </plugin>
@@ -3044,18 +3047,25 @@
         <plugin name="Vpn Manager 1.1.7 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-vpnmanager_1.1.7-py3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn h82h v.14.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-h82h_14.8_all.ipk"</url>
+        <plugin name="Wireguard-tnap v.4.0+git0+3c1c57226e-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-tnap_4.0+git0+3c1c57226e-r0_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn 13.5 aarch64 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-aarch64_13.5_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.16.3 mips all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-mips_16.3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn 14.8 mips all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-mips_14.8_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.16.3 aarch64 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-aarch64_16.3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn v.14.8 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn_14.8_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.16.3 h82h all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-h82h_16.3_all.ipk"</url>
         </plugin>
+        <plugin name="Wireguard Vpn v.16.3 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn_16.3_all.ipk"</url>
+        </plugin>
+        <plugin name="Wireguard Vpn v.15.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn_15.4_all.ipk"</url>
+        </plugin>
+
     </plugins>
     <!-- WEATHER TOOLS -->
     <plugins cont="WeatherTools ">
