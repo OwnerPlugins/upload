@@ -995,8 +995,8 @@
         <plugin name="WiFi Manager v.1.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.5_all.ipk"</url>
         </plugin>
-        <plugin name="World Cam v.8.2 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.2_all.ipk"</url>
+        <plugin name="World Cam v.8.3 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.3_all.ipk"</url>
         </plugin>
         <plugin name="Xc Diamond v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.1_all.ipk"</url>
@@ -1125,8 +1125,8 @@
         <plugin name="WiFi Manager v.1.5">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.5_all.deb"</url>
         </plugin>
-        <plugin name="World Cam v.8.2">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.2_all.deb"</url>
+        <plugin name="World Cam v.8.3">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.3_all.deb"</url>
         </plugin>
         <plugin name="XC Diamond v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.1_all.deb"</url>
