@@ -3023,29 +3023,32 @@
         <plugin name="OpenVpn Setup Nord v.0.6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-openvpnsetupnord_0.6_all.ipk"</url>
         </plugin>
-        <plugin name="Perfect Privacy 1.4.4 PY2 all">
+        <plugin name="Perfect Privacy v.1.4.4 PY2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-perfectprivacy_1.4.4_all.ipk"</url>
         </plugin>
-        <plugin name="Perfect Privacy 1.4.4 PY3 all">
+        <plugin name="Perfect Privacy v.1.4.4 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-perfectprivacy_1.4.4-py3_all.ipk"</url>
         </plugin>
-        <plugin name="Pure Vpn 1.1.0 PY3 all">
+        <plugin name="Pure Vpn v.1.1.0 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-purevpn_1.1.0-py3_all.ipk"</url>
         </plugin>
-        <plugin name="Pure Vpn 1.0.9 all">
+        <plugin name="Pure Vpn v.1.0.9 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-purevpn_1.0.9_all.ipk"</url>
         </plugin>
-        <plugin name="Surf Shark vpn 1.0.5-py3 all">
+        <plugin name="Surf Shark vpn v.1.0.5-py3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-surfsharkvpn_1.0.5-py3_all.ipk"</url>
         </plugin>
-        <plugin name="Surf Shark vpn 1.0.5 all">
+        <plugin name="Surf Shark vpn v.1.0.5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-surfsharkvpn_1.0.5_all.ipk"</url>
         </plugin>
         <plugin name="Wireguard Vpn v.3.0-r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguardvpn_3.0-r1_all.ipk"</url>
         </plugin>
-        <plugin name="Vpn Manager 1.1.7 PY3 all">
+        <plugin name="Vpn Manager v.1.1.7 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-vpnmanager_1.1.7-py3_all.ipk"</url>
+        </plugin>
+        <plugin name="Wireflow v.0.18.1-r1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireflow_0.18.1-r1_all.ipk"</url>
         </plugin>
         <plugin name="Wireguard-tnap v.4.0+git0+3c1c57226e-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-tnap_4.0+git0+3c1c57226e-r0_all.ipk"</url>
