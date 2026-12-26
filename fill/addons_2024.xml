@@ -3047,8 +3047,8 @@
         <plugin name="Vpn Manager v.1.1.7 PY3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-vpnmanager_1.1.7-py3_all.ipk"</url>
         </plugin>
-        <plugin name="Wireflow v.0.18.1-r1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireflow_0.18.1-r1_all.ipk"</url>
+        <plugin name="Wireflow v.20.0-r1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireflow_0.20.0-r1_all.ipk"</url>
         </plugin>
         <plugin name="Wireguard-tnap v.4.0+git0+3c1c57226e-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-tnap_4.0+git0+3c1c57226e-r0_all.ipk"</url>
