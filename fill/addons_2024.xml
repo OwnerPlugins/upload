@@ -1254,6 +1254,9 @@
         <plugin name="Disney Plus Vod v.0.2-r1.0 arm64">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-disneyplusvod_0.2-r1.0_arm64.deb"</url>
         </plugin>
+        <plugin name="Dmxcsa v.2.3 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-dmxcsa_2.3.deb"</url>
+        </plugin>
         <plugin name="Dreamflash v.4.5-r5 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-systemplugins-dreamflash_4.5-r5_all.deb"</url>
         </plugin>
@@ -2705,11 +2708,11 @@
         <plugin name="Device Manager 1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-systemplugins-devicemanager_1.2_all.ipk"</url>
         </plugin>
-        <plugin name="Levi45Dmxcsa 1.2 all">
+        <plugin name="Levi45Dmxcsa 2.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-levi45dmxcsa_1.2_all.ipk"</url>
         </plugin>
         <plugin name="Dmxcsa v1.2 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsa_1.2_all.ipk"</url>
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dmxcsa_2.2_all.ipk"</url>
         </plugin>
         <plugin name="Dream Explorer mod. Lululla 7.7 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-dreamexplorer_7.7_all.ipk"</url>
@@ -3888,8 +3891,8 @@
         <plugin name="FHD Dreamosat Xaurora v.1.5.7 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-dreamosatxaurora_1.5.7_all.ipk"</url>
         </plugin>
-        <plugin name="FHD GLASS v.1.0.142 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-fullhdglass_1.0.142_all.ipk"</url>
+        <plugin name="FHD GLASS v.1.0.154 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-fullhdglass_1.0.154_all.ipk"</url>
         </plugin>
 
         <plugin name="FHD Fury v.7.0 all">
