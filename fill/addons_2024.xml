@@ -911,6 +911,9 @@
         <plugin name="mmPicons v.1.6 mMark all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-mmpicons_1.6_all.ipk"</url>
         </plugin>
+        <plugin name="MovieJukeBox v.1.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.1_all.ipk"</url>
+        </plugin>
         <plugin name="NoIp DynDns Exp.+conf v.1.31 modded Lululla">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-noipdyndns-modded_experimental-1.31_all.ipk"</url>
         </plugin>
@@ -1073,6 +1076,9 @@
         </plugin>
         <plugin name="Movie Browser v.4.4">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviebrowser_4.4_all.deb"</url>
+        </plugin>
+        <plugin name="MovieJukeBox v.1.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.1_all.deb"</url>
         </plugin>
         <plugin name="OAWeather v.4.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oaweather_4.1_all.deb"</url>
