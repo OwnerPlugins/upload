@@ -742,8 +742,8 @@
         <plugin name="Bouquet Maker Xtream v.1.86.20261216_ all all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.86.20261216_all.ipk"</url>
         </plugin>
-        <plugin name="eStalker v.1.44.20260807 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-estalker_1.44.20260807_all.ipk"</url>
+        <plugin name="eStalker v.1.57.20261227 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-estalker_1.57.20261227_all.ipk"</url>
         </plugin>
         <plugin name="Jedimakerxtream v.6.40_20250212 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-jedimakerxtream_6.40.20250212_all.ipk"</url>
@@ -788,8 +788,8 @@
         <plugin name="Bouquet Maker Xtream v.1.86.20261216 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-bouquetmakerxtream_1.86.20261216_all.deb"</url>
         </plugin>
-        <plugin name="eStalker v.1.44_20260807 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-estalker_1.44_20260807.deb"</url>
+        <plugin name="eStalker v.1.57.20261227 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-estalker_1.57_20261227_all.deb"</url>
         </plugin>
         <plugin name="Jedimakerxtream v.6.40_20250212 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/kiddac/enigma2-plugin-extensions-jedimakerxtream_6.40_20250212_all.deb"</url>
@@ -911,8 +911,8 @@
         <plugin name="mmPicons v.1.6 mMark all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-mmpicons_1.6_all.ipk"</url>
         </plugin>
-        <plugin name="MovieJukeBox v.1.1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.1_all.ipk"</url>
+        <plugin name="MovieJukeBox v.1.2 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.2_all.ipk"</url>
         </plugin>
         <plugin name="NoIp DynDns Exp.+conf v.1.31 modded Lululla">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-noipdyndns-modded_experimental-1.31_all.ipk"</url>
@@ -1077,8 +1077,8 @@
         <plugin name="Movie Browser v.4.4">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviebrowser_4.4_all.deb"</url>
         </plugin>
-        <plugin name="MovieJukeBox v.1.1 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.1_all.deb"</url>
+        <plugin name="MovieJukeBox v.1.2 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.2_all.deb"</url>
         </plugin>
         <plugin name="OAWeather v.4.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oaweather_4.1_all.deb"</url>
@@ -2218,8 +2218,8 @@
         <plugin name="Radio Warder Evolution v0.2.25 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-radio-warder-evolution_0.2.25_all.ipk"</url>
         </plugin>
-        <plugin name="Retro Dab Radio v.2.5-r0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-retrodabradio_2.5-r0_all.ipk"</url>
+        <plugin name="Retro Dab Radio v.2.5.1-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-retrodabradio_2.5.1-r0_all.ipk"</url>
         </plugin>
         <plugin name="Ipaudiopro_1.4_aarch64 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-ipaudiopro_1.4_aarch64.ipk"</url>
@@ -2654,8 +2654,11 @@
         <plugin name="Bitrate Permanent v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-permanentbitrate-fhd_1.1_all.ipk"</url>
         </plugin>
-        <plugin name="Bitrate 2.1 mod. lululla all">
+        <plugin name="Bitrate v.2.1 mod. lululla all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-bitrate_2.1_all.ipk"</url>
+        </plugin>
+        <plugin name="Bitrate Pro v.1.0.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-bitratepro_1.0.1_all.ipk"</url>
         </plugin>
         <plugin name="Bootlogo changer v.1.0.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-bootlogochanger_1.0.3_all.ipk"</url>
@@ -2853,8 +2856,8 @@
         <plugin name="NoIp auto login v.0.3">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-noipautologin_0.3-r0_all.ipk"</url>
         </plugin>
-        <plugin name="Nextwebif v.0.8.0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-nextwebif_0.8.0_all.ipk"</url>
+        <plugin name="Nextwebif v.0.8.1 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-nextwebif_0.8.1_all.ipk"</url>
         </plugin>        
         <plugin name="Openwebif 2.2.0-git20240526-r2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-openwebif_2.2.0-git20240526-r2_all.ipk"</url>
