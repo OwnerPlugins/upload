@@ -851,8 +851,8 @@
         <plugin name="Clear MEM v.1.11 Modded Lululla all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-clearmem_1.11_all.ipk"</url>
         </plugin>
-        <plugin name="Command Center v.1.5 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-commandcenter_1.5_all.ipk"</url>
+        <plugin name="Command Center v.1.6 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-commandcenter_1.6_all.ipk"</url>
         </plugin>
         <plugin name="CrashLogViewer v.2.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-crashlogviewer_2.1_all.ipk"</url>
@@ -1041,8 +1041,8 @@
         <plugin name="CI Plus Helper v.7.2">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-ci-plus-helper_7.2_all.deb"</url>
         </plugin>
-        <plugin name="Command Center v.1.5">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-commandcenter_1.5_all.deb"</url>
+        <plugin name="Command Center v.1.6">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-commandcenter_1.6_all.deb"</url>
         </plugin>
         <plugin name="DD RSS Reader v.1.4">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-ddrssreader_1.4_all.deb"</url>
