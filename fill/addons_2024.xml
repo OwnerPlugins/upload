@@ -3082,8 +3082,8 @@
         <plugin name="Wireguard-tnap v.4.0+git0+3c1c57226e-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-tnap_4.0+git0+3c1c57226e-r0_all.ipk"</url>
         </plugin>
-        <plugin name="Wireguard Vpn v.5.0-r7 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguardvpn_5.0-r7_all.ipk"</url>
+        <plugin name="Wireguard Vpn v.5.0-r8 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguardvpn_5.0-r8_all.ipk"</url>
         </plugin>
         <plugin name="Wireguard Vpn v.16.3 mips all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-wireguard-vpn-mips_16.3_all.ipk"</url>
