@@ -1577,6 +1577,9 @@
         <plugin name="Simple Zoom Panel v.2.2.6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-simple-zoom-panel_2.2.6_all.deb"</url>
         </plugin>
+        <plugin name="Simple Sport Bar v.1.4.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-simplysportsbar_1.4.0_all.deb"</url>
+        </plugin>
         <plugin name="Skincomponents Extmultilistselection all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-skincomponents-extmultilistselection_all.deb"</url>
         </plugin>
@@ -2218,8 +2221,8 @@
         <plugin name="Radio Warder Evolution v0.2.25 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-radio-warder-evolution_0.2.25_all.ipk"</url>
         </plugin>
-        <plugin name="Retro Dab Radio v.2.5.1-r0 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-retrodabradio_2.5.1-r0_all.ipk"</url>
+        <plugin name="Retro Dab Radio v.2.5.4-r0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-retrodabradio_2.5.4-r0_all.ipk"</url>
         </plugin>
         <plugin name="Ipaudiopro_1.4_aarch64 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-ipaudiopro_1.4_aarch64.ipk"</url>
@@ -2497,6 +2500,10 @@
         <plugin name="Simply Score v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-simplyscores_1.0_all.ipk"</url>
         </plugin>
+        <plugin name="Simply Sport Bar v.1.4.0 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-simplysportsbar_1.4.0_all.ipk"</url>
+        </plugin>
+
         <plugin name="Sofascore 1.0+git5+fe8ae61-r0 cortexa15hf-neon-vfpv4">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-sofascore_1.0+git5+fe8ae61-r0_cortexa15hf-neon-vfpv4.ipk"</url>
         </plugin>
