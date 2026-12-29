@@ -1004,8 +1004,8 @@
         <plugin name="Xc Diamond v.1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.2_all.ipk"</url>
         </plugin>
-        <plugin name="Xc Forever Gold v.5.5 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcplugin-forever_5.5_all.ipk"</url>
+        <plugin name="Xc Forever Gold v.5.6 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcplugin-forever_5.6_all.ipk"</url>
         </plugin>
         <plugin name="Xcplugin-iptv-mod-lululla v.6.7 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcplugin-iptv-mod-lululla_6.7_all.ipk"</url>
@@ -1137,8 +1137,8 @@
         <plugin name="XC Diamond v.1.2">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcdiamond_1.2_all.deb"</url>
         </plugin>
-        <plugin name="XC Forever Gold v.5.5">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcplugin-forever_5.5_all.deb"</url>
+        <plugin name="XC Forever Gold v.5.6">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcplugin-forever_5.6_all.deb"</url>
         </plugin>
         <plugin name="XXX Plugin v.1.5">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.5_all.deb"</url>
