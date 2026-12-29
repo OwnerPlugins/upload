@@ -1140,8 +1140,8 @@
         <plugin name="XC Forever Gold v.5.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xcplugin-forever_5.6_all.deb"</url>
         </plugin>
-        <plugin name="XXX Plugin v.1.5">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.5_all.deb"</url>
+        <plugin name="XXX Plugin v.1.6">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.6_all.deb"</url>
         </plugin>
         <plugin name="Metrix Confluence XP Pro Skin v.3.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-skins-metrixconfluencexp-pro-atv-dragon-lululla_3.0_all.deb"</url>
@@ -3260,8 +3260,8 @@
         <plugin name="Xvideos18plus v.1.0 +18 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xvideos18plus_1.0_all.ipk"</url>
         </plugin>
-        <plugin name="XXXplugin v.1.5 +18 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.5_all.ipk"</url>
+        <plugin name="XXXplugin v.1.6 +18 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.6_all.ipk"</url>
         </plugin>
     </plugins>
     <!-- ADULTS 2.2 -->
@@ -3317,8 +3317,8 @@
         <plugin name="Xvideos18plus v.1.0 +18">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xvideos18plus_1.0_all.deb"</url>
         </plugin>
-        <plugin name="XXXplugin v.1.5 +18">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.5_all.deb"</url>
+        <plugin name="XXXplugin v.1.6 +18">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-xxxplugin_1.6_all.deb"</url>
         </plugin>
     </plugins>
     <!-- OTHER 2.0 -->
