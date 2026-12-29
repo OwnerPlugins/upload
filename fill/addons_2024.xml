@@ -833,8 +833,8 @@
         <plugin name="Apod Picture of the Day v.2.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apod_2.3_all.ipk"</url>
         </plugin>
-        <plugin name="Apsat TV v.1.5 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apsattv_1.5_all.ipk"</url>
+        <plugin name="Apsat TV v.1.6 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apsattv_1.6_all.ipk"</url>
         </plugin>
         <plugin name="AstroSky v.1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-astrosky_1.2_all.ipk"</url>
@@ -1023,8 +1023,8 @@
         <plugin name="APOD v.2.3">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apod_2.3_all.deb"</url>
         </plugin>
-        <plugin name="Apsat TV v.1.5">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apsattv_1.5_all.deb"</url>
+        <plugin name="Apsat TV v.1.6">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-apsattv_1.6_all.deb"</url>
         </plugin>
         <plugin name="Backsncovers v.1.5">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-backsncovers_1.5_all.deb"</url>
