@@ -589,8 +589,8 @@
         <plugin name="Mizouiptvfree v.1.5.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-mizouiptvfree_1.5.3_all.ipk"</url>
         </plugin>
-        <plugin name="Movie Browser v.4.4 edit Lululla all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-moviebrowser_4.4_all.ipk"</url>
+        <plugin name="Movie Browser v.4.5 edit Lululla all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-moviebrowser_4.5_all.ipk"</url>
         </plugin>
         <plugin name="Movietime v.1.0_r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-movietime_1.0_r1_all.ipk"</url>
@@ -1074,8 +1074,8 @@
         <plugin name="mmPicons v.1.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-mmpicons_1.6_all.deb"</url>
         </plugin>
-        <plugin name="Movie Browser v.4.4">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviebrowser_4.4_all.deb"</url>
+        <plugin name="Movie Browser v.4.5">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviebrowser_4.5_all.deb"</url>
         </plugin>
         <plugin name="MovieJukeBox v.1.2 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.2_all.deb"</url>
