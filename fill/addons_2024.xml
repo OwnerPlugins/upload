@@ -321,8 +321,8 @@
         <plugin name="Simple Iptv Epg v.4.0.0-r1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-simpleiptvepg_4.0.0-r1_all.ipk"</url>
         </plugin>
-        <plugin name="Tivi Epg v.1.0.20 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tiviepg_1.0.20_all.ipk"</url>
+        <plugin name="Tivi Epg v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tiviepg_1.0.9_all.ipk"</url>
         </plugin>
         <plugin name="TMDB2 v.2.2.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_epg/enigma2-plugin-extensions-tmdb2_2.2.1_all.ipk"</url>
@@ -682,11 +682,14 @@
         <plugin name="Stream Title Songs v.1.0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-streamtitle_1.0_all.ipk"</url>
         </plugin>
-        <plugin name="TiviMateE2 v.1.051 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk"</url>
+        <plugin name="TiviHome v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivihome_1.0.9_all.ipk"</url>
         </plugin>
-        <plugin name="Tivimatemanager v.1.0.0-beta5 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatemanager_1.0.0-beta5_all.ipk"</url>
+        <plugin name="TiviMateE2 v.1.0.60 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatee2_1.0.60_all.ipk"</url>
+        </plugin>
+        <plugin name="Tivimatemanager v.1.0.0-beta9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-tivimatemanager_1.0.0-beta9_all.ipk"</url>
         </plugin>
         <plugin name="Torrent Player v.1.3a all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_iptv/enigma2-plugin-extensions-torreplayer_1.3a_all.ipk"</url>
@@ -1625,15 +1628,19 @@
         <plugin name="The Weather py2-py3 v.2.6 r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-theweather-py3_2.6_r0_all.deb"</url>
         </plugin>
-        <plugin name="Tivimatee2 v.1.0.37 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tivimatee2_1.0.37_all.deb"</url>
+        <plugin name="Tivi Mate e2 v.1.0.60 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tivimatee2_1.0.60_all.deb"</url>
         </plugin>
-        <plugin name="Tivi Epg v.1.0.20 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tiviepg_1.0.20_all.deb"</url>
+        <plugin name="Tivi Epg v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tiviepg_1.0.9_all.deb"</url>
         </plugin>
-        <plugin name="Tivi Sport v.1.0.24 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.24_all.deb"</url>
+        <plugin name="Tivi Home v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-tivihome_1.0.9_all.ipk"</url>
         </plugin>
+        <plugin name="Tivi Sport v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TiviSport_1.0.9_all.deb"</url>
+        </plugin>
+
         <plugin name="TMBD v.8.6-r5-by-Dima73-Mod-RAED">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/TMBD_8.6-r5-by-Dima73-Mod-RAED_DreamOS.deb"</url>
         </plugin>
@@ -2524,8 +2531,8 @@
         <plugin name="Telekomsport 2.0+git93+b0dca2f-r0 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/enigma2-plugin-extensions-telekomsport_2.0+git93+b0dca2f-r0.ipk"</url>
         </plugin>
-        <plugin name="TiviSport v.1.0.24 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.24_all.ipk"</url>
+        <plugin name="TiviSport v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_sport/TiviSport_1.0.9_all.ipk"</url>
         </plugin>
         
         <plugin name="Wazzup fnc 1.5 r0 mips32el">
@@ -3979,6 +3986,9 @@
         </plugin>
         <plugin name="FHD Odreamy v.2.6 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-odreamy-fhd_2.6_all.ipk"</url>
+        </plugin>
+        <plugin name="FHD TiviNova v.1.0.9 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-tivinova_1.0.9_all.ipk"</url>
         </plugin>
         <plugin name="FHD Xmas Meets Skallihd mod.Fhd v.1.03 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-xmas-meets-skallihd-mod-fhd_1.03_all.ipk"</url>
