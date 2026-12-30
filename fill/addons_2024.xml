@@ -1080,8 +1080,8 @@
         <plugin name="MovieJukeBox v.1.4 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-moviejukebox_1.4_all.deb"</url>
         </plugin>
-        <plugin name="OAWeather v.4.3">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oaweather_4.3_all.deb"</url>
+        <plugin name="OAWeather v.4.4">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oaweather_4.4_all.deb"</url>
         </plugin>
         <plugin name="Oroscopo Italia v.1.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-oroscopo_1.1_all.deb"</url>
@@ -3128,8 +3128,8 @@
         <plugin name="Netatmo v.1.7.3 20230530-r345 py3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-netatmo_1.7.3-20230530-r345_py3branch_all.ipk"</url>
         </plugin>
-        <plugin name="OaWeather v.4.3 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-oaweather_4.3_all.ipk"</url>
+        <plugin name="OaWeather v.4.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-oaweather_4.4_all.ipk"</url>
         </plugin>
         <plugin name="OaWeather-iet v.1.4B all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-oaweatheriet5_1.4B_all.ipk"</url>
