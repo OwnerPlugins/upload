@@ -980,8 +980,8 @@
         <plugin name="Televideo RAI v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-televideorai_1.1_all.ipk"</url>
         </plugin>
-        <plugin name="TvDream v.1.4 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-tvdream_1.4_all.ipk"</url>
+        <plugin name="TvDream v.1.5 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-tvdream_1.5_all.ipk"</url>
         </plugin>
         <plugin name="TVGarden v.3.3 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-tvgarden_3.3_all.ipk"</url>
@@ -1110,8 +1110,8 @@
         <plugin name="Scsearch v.1.30.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-scsearch_1.30.1_pub_all.deb"</url>
         </plugin>
-        <plugin name="TvDream v.1.4">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-tvdream_1.4_all.deb"</url>
+        <plugin name="TvDream v.1.5">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-tvdream_1.5_all.deb"</url>
         </plugin>
         <plugin name="TVGarden v.3.3">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-tvgarden_3.3_all.deb"</url>
