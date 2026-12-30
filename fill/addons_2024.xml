@@ -941,8 +941,8 @@
         <plugin name="RadioM v.1.7 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiom_1.7_all.ipk"</url>
         </plugin>
-        <plugin name="RaiPlay v.2.3 all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.3_all.ipk"</url>
+        <plugin name="RaiPlay v.2.4 all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.4_all.ipk"</url>
         </plugin>
         <plugin name="RSILive v.1.1 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.8_all.ipk"</url>
@@ -1098,8 +1098,8 @@
         <plugin name="RadioM v.1.7">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-radiom_1.7_all.deb"</url>
         </plugin>
-        <plugin name="RaiPlay v.2.3">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.3_all.deb"</url>
+        <plugin name="RaiPlay v.2.4">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-raiplay_2.4_all.deb"</url>
         </plugin>
         <plugin name="RSILive v.1.8">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-rsilive_1.8_all.deb"</url>
