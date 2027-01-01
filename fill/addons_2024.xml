@@ -4134,6 +4134,9 @@
         <plugin name="FHD Skinotv v.0.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-skinotvfhd_0.1_all.ipk"</url>
         </plugin>
+        <plugin name="FHD Tivineo v.1.0-r1">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_OpenAtv/enigma2-plugin-skins-tivineo_1.0-r1_all.ipk"</url>
+        </plugin>
         <plugin name="FHD Xmas Meets Skallihd mod.Fhd v.1.01">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/Skins_Oebased/enigma2-plugin-skins-xmas-meets-skallihd-mod-fhd_1.01_all.ipk"</url>
         </plugin>
