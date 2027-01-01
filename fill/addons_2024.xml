@@ -3212,12 +3212,6 @@
         <plugin name="Weather Pro v.2.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherpro_2.0_all.ipk"</url>
         </plugin>
-        <plugin name="Weather b1.3 py_3.9.9">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-weather_b1.3_py_3.9.9_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather b1.1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-weather_b1.1_all.ipk"</url>
-        </plugin>
         <plugin name="Weather 3.99 r0 mips32el">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weatherplugin_3.999+git4966+c9ff6c4-r0_mips32el.ipk"</url>
         </plugin>
@@ -3232,9 +3226,6 @@
         </plugin>
         <plugin name="Weather Etweer 4.4.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-hetweer_4.4.0_all.ipk"</url>
-        </plugin>
-        <plugin name="Weather C1.1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-weather_c1.1_all.ipk"</url>
         </plugin>
         <plugin name="Weather Forecast 1.0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_weather/enigma2-plugin-extensions-weather-forecast_1.0_mipsel.ipk"</url>
