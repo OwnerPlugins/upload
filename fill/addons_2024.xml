@@ -1249,8 +1249,8 @@
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-ChannelLingo_1.1_all.deb"</url>
         </plugin>
 
-        <plugin name="CineView Picons Manager v.1.2.0-r1_all">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-channelselectionplus_0.1.1-r8_all.deb"</url>
+        <plugin name="CineView Picons Manager v.1.2.0-r10_all">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/enigma2-plugin-extensions-channelselectionplus_0.1.10-r8_all.deb"</url>
         </plugin>
         <plugin name="Ciplushelper v.5.4-r0">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.5/varius/CineView_Picons_Manager_1.2.0-r1_all.deb"</url>
@@ -1709,8 +1709,8 @@
     <!-- MEDIAPORTAL - YOUTUBE -->
     <plugins cont="Mediaplayer-Youtube ">
     
-        <plugin name="EMC mod. v.5.2.1">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-emcmod_5.2.1_all.ipk"</url>
+        <plugin name="EMC mod. v.5.4.1">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-emcmod_5.4.1_all.ipk"</url>
         </plugin>    
         <plugin name="Mediaportal Update v.1.82">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_youtube/enigma2-plugin-extensions-mpupdate_1.82_all.ipk"</url>
@@ -2253,8 +2253,8 @@
         <plugin name="Radio Warder Evolution v0.2.25">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-radio-warder-evolution_0.2.25_all.ipk"</url>
         </plugin>
-        <plugin name="Retro Dab Radio v.2.5.9-r0">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-retrodabradio_2.5.9-r0_all.ipk"</url>
+        <plugin name="Retro Dab Radio v.2.6.0-r0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-retrodabradio_2.6.0-r0_all.ipk"</url>
         </plugin>
         <plugin name="Ipaudiopro_1.4_aarch64">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_radio/enigma2-plugin-extensions-ipaudiopro_1.4_aarch64.ipk"</url>
@@ -2793,9 +2793,6 @@
         <plugin name="E2 Toolkit v.2.6">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-e2toolkit_2.7_all.ipk"</url>
         </plugin>
-        <plugin name="EMC Mod Standalone v.5.0.2">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-emcmod_5.0.2_all.ipk"</url>
-        </plugin>
         <plugin name="Eparted_0.13-r1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/eparted_0.13-r1_all.ipk"</url>
         </plugin>
@@ -3034,8 +3031,8 @@
         <plugin name="Unrar 4 mips32el">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/unrar_4.0.4-r0_mips32el.ipk"</url>
         </plugin>
-        <plugin name="Updateuser 1.7">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-updateuser_1.7_all.ipk"</url>
+        <plugin name="Updateuser 1.9">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/enigma2-plugin-extensions-updateuser_1.9_all.ipk"</url>
         </plugin>
         <plugin name="Utility 0.1">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/plugin_utility/utility_0.1_all.ipk"</url>
@@ -3094,8 +3091,8 @@
         <plugin name="Nord vpn connector v.0.7-r1 mod Lululla by raed">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-nordvpnconnector_0.7-r1-by-raed-mod-lululla_all.ipk"</url>
         </plugin>
-        <plugin name="Nordvpn-nordlynx v.1.0.0">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-nordvpn-nordlynx_1.0.0_all.ipk"</url>
+        <plugin name="Nordvpn-nordlynx v.1.1.0">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/vpn/enigma2-plugin-extensions-nordvpn-nordlynx_1.1.0_all.ipk"</url>
         </plugin>
         <plugin name="OpenVpnManager v.2.8">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-openvpnmanager_2.8_all.ipk"</url>
