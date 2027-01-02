@@ -1005,8 +1005,8 @@
         <plugin name="Vavoo Stream online v.2.00 all">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_2.00_all.ipk"</url>
         </plugin>
-        <plugin name="WiFi Manager v.1.8">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.8_all.ipk"</url>
+        <plugin name="WiFi Manager v.1.9">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.9_all.ipk"</url>
         </plugin>
         <plugin name="World Cam v.8.8">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.8_all.ipk"</url>
@@ -1138,8 +1138,8 @@
         <plugin name="Vavoo v.2.00">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-vavoo_2.00_all.deb"</url>
         </plugin>
-        <plugin name="WiFi Manager v.1.8">
-            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.8_all.deb"</url>
+        <plugin name="WiFi Manager v.1.9">
+            <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-wifimanager_1.9_all.deb"</url>
         </plugin>
         <plugin name="World Cam v.8.8">
             <url>"https://github.com/Belfagor2005/upload/raw/main/oe2.0/lululla/enigma2-plugin-extensions-worldcam_8.8_all.deb"</url>
